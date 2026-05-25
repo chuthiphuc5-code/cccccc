@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Curator | Portfolio</title>
+
+  <!--Chặn lưu trữ cache-->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+  <meta http-equiv="Pragma" content="no-cache"/>
+  <meta http-equiv="Expires" content="0"/>
+
+  <!--Fonts-->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+  <!--Tailwind CDN-->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "inverse-surface": "#e5e2e1",
+            "surface-dim": "#131313",
+            "outline": "#8e90a2",
+            "surface-container-high": "#2a2a2a",
+            "on-tertiary": "#5b1a00",
+            "secondary-fixed-dim": "#c0c8cd",
+            "on-primary-container": "#efefff",
+            "surface-container": "#201f1f",
+            "inverse-primary": "#124af0",
+            "surface": "#131313",
+            "surface-bright": "#393939",
+            "on-secondary-fixed": "#151d21",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed": "#ffdbcf",
+            "tertiary": "#ffb59b",
+            "tertiary-fixed-dim": "#ffb59b",
+            "surface-container-highest": "#353534",
+            "on-tertiary-fixed-variant": "#812800",
+            "inverse-on-surface": "#313030",
+            "on-surface": "#e5e2e1",
+            "secondary-fixed": "#dce4e9",
+            "on-secondary-container": "#b2b9bf",
+            "error": "#ffb4ab",
+            "primary": "#b8c3ff",
+            "primary-container": "#2e5bff",
+            "on-primary": "#002388",
+            "tertiary-container": "#c24100",
+            "background": "#131313",
+            "on-surface-variant": "#c4c5d9",
+            "on-primary-fixed": "#001356",
+            "surface-variant": "#353534",
+            "on-primary-fixed-variant": "#0035be",
+            "secondary": "#c0c8cd",
+            "on-tertiary-fixed": "#380d00",
+            "on-background": "#e5e2e1",
+            "error-container": "#93000a",
+            "secondary-container": "#424a4f",
+            "on-error": "#690005",
+            "on-secondary": "#2a3136",
+            "surface-container-lowest": "#0e0e0e",
+            "primary-fixed": "#dde1ff",
+            "surface-tint": "#b8c3ff",
+            "primary-fixed-dim": "#b8c3ff",
+            "outline-variant": "#434656",
+            "surface-container-low": "#1c1b1b",
+            "on-tertiary-container": "#ffece6",
+            "on-secondary-fixed-variant": "#40484c"
+          },
+          borderRadius: {
+            DEFAULT: "0.125rem",
+            lg: "0.25rem",
+            xl: "0.5rem",
+            full: "0.75rem"
+          },
+          fontFamily: {
+            headline: ["Inter"],
+            body: ["Newsreader"],
+            label: ["Inter"]
+          }
+        }
+      }
+    }
+  </script>
+
+  <!--Code JS-->
+  <script type="text/javascript" src="./main.js"></script>
+
+  <!--Code CSS-->
+  <link type="text/css" rel="stylesheet" href="./style.css"/>
+</head>
+
+<body class="bg-surface text-on-surface font-headline selection:bg-primary-container selection:text-on-primary-container">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-md shadow-[0px_20px_40px_rgba(0,0,0,0.4)]">
+    <div class="flex justify-between items-center px-8 py-6 max-w-[1440px] mx-auto">
+      <div class="font-black text-xl tracking-tighter text-[#E5E2E1]" onclick="scrollToSection('Gioi_thieu')" style="cursor:pointer">
+        The Curator
+      </div>
+      <div class="hidden md:flex items-center gap-10">
+        <a href="#Gioi_thieu" class="nav-link">About</a>
+        <a href="#Du_an"      class="nav-link">Projects</a>
+        <a href="#Chung_chi"  class="nav-link">Certificates</a>
+        <a href="#Lien_he"    class="nav-link">Contact</a>
+      </div>
+      <button onclick="scrollToSection('Lien_he')"
+        class="bg-gradient-to-br from-primary-container to-inverse-primary text-on-primary-container font-bold uppercase text-[12px] tracking-tight px-6 py-3 rounded-md transition-all duration-300 hover:opacity-80 active:scale-90">
+        Hire Me
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="min-h-screen flex flex-col justify-center items-start px-8 md:px-24 pt-20">
+      <div class="max-w-4xl">
+        <span class="font-label uppercase tracking-[0.2em] text-outline text-sm mb-6 block">KTS. NGUYỄN HOÀNG NAM</span>
+        <h1 class="text-7xl md:text-9xl font-black tracking-tighter text-on-surface leading-[0.9] mb-8">
+          KIẾN TẠO <br/>
+          <span class="text-primary italic font-body font-normal">Di Sản</span> SỐ.
+        </h1>
+        <p class="font-body italic text-2xl md:text-3xl text-outline max-w-2xl mb-12 leading-relaxed">
+          Đưa tầm nhìn nghệ thuật vào các giải pháp công nghệ hiện đại, kiến tạo những trải nghiệm kỹ thuật số đầy cảm hứng và giá trị bền vững.
+        </p>
+        <div class="flex items-center gap-8">
+          <button onclick="scrollToSection('Lien_he')"
+            class="bg-gradient-to-br from-primary-container to-inverse-primary text-on-primary-container px-10 py-5 rounded-md font-bold tracking-tight transition-all duration-300 hover:opacity-90 active:scale-95 shadow-lg">
+            Bắt đầu dự án ngay
+          </button>
+          <a href="#Du_an" class="text-primary font-bold border-b border-primary/30 pb-1 transition-all hover:border-primary">
+            Xem tác phẩm
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Giới thiệu -->
+    <section id="Gioi_thieu" class="py-32 px-8 md:px-24 bg-surface-container-low">
+      <div class="max-w-[1440px] mx-auto grid md:grid-cols-2 gap-20 items-center">
+        <div class="relative group">
+          <div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-sm">
+            <img src="./Images/Chan_dung.jpg" alt="Profile photo"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"/>
+          </div>
+          <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-primary-container/20 backdrop-blur-xl rounded-full flex items-center justify-center border border-outline-variant/15">
+            <span class="text-primary font-black text-2xl">10+</span>
+          </div>
+        </div>
+        <div>
+          <h2 class="font-label uppercase tracking-widest text-outline text-sm mb-4">Về Tôi</h2>
+          <h3 class="text-5xl font-black tracking-tighter mb-8">Người kể chuyện qua các điểm ảnh và mã nguồn.</h3>
+          <div class="space-y-6 font-body text-xl text-outline-variant leading-relaxed">
+            <p>Chào bạn, tôi là Nam — một nhà thiết kế và phát triển sáng tạo với niềm đam mê bất tận dành cho sự hoàn mỹ của giao diện và tính hiệu quả của hệ thống.</p>
+            <p>Với hơn một thập kỷ kinh nghiệm trong ngành công nghiệp số, tôi không chỉ xây dựng website; tôi xây dựng những không gian trải nghiệm nơi thẩm mỹ editorial gặp gỡ công nghệ tiên phong.</p>
+            <p>Phương châm của tôi là "Sự tinh tế nằm ở sự giản lược". Tôi tin rằng mọi yếu tố trên màn hình đều phải phục vụ một mục đích rõ ràng và mang lại cảm xúc cho người sử dụng.</p>
+          </div>
+          <div class="mt-12 flex gap-4 flex-wrap">
+            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-xs font-label uppercase tracking-wider text-on-surface-variant">UI/UX Design</span>
+            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-xs font-label uppercase tracking-wider text-on-surface-variant">Full-stack Dev</span>
+            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-xs font-label uppercase tracking-wider text-on-surface-variant">Creative Direction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Dự án -->
+    <section id="Du_an" class="py-32 px-8 md:px-24">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="flex justify-between items-end mb-20">
+          <div class="max-w-xl">
+            <h2 class="font-label uppercase tracking-widest text-outline text-sm mb-4">Dự Án Tiêu Biểu</h2>
+            <h3 class="text-6xl font-black tracking-tighter">Bộ sưu tập <br/><span class="font-body italic font-normal text-primary">chọn lọc.</span></h3>
+          </div>
+          <p class="hidden md:block font-body italic text-xl text-outline max-w-xs text-right">
+            Khám phá cách chúng tôi định hình tương lai kỹ thuật số qua từng chi tiết nhỏ nhất.
+          </p>
+        </div>
+        <div class="perspective-grid">
+          <div class="group cursor-pointer">
+            <div class="aspect-video bg-surface-container-low overflow-hidden rounded-sm mb-8 relative">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdjHDd9VJpw1iu3xo2e_kD2kWAg-z4CrIAc2Fh0RZL1aEEhu9j-rAVeWW2_YAVKDt8VAzBqKl5z7lfDrHF37XEl3iKgthiNbVMtYBEID7X_i57143cL3yIvwtAPTUfp7vHDS_9fAA8jf1eicL0uDrARzPAw4MkgBvR8z1puGi4KmJecmX29oHQHx8XNufUrxUS8InZLuVMqG68XO_G3FE0hm-_WdOCZKF_8LhSLImSCFGeIQrMo_mMmrvW7j51Akt63i22itPFUFs"
+                alt="Ethereal Couture" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"/>
+              <div class="project-overlay">
+                <span class="bg-primary text-on-primary px-8 py-3 rounded-md font-bold tracking-tight">Khám Phá Dự Án</span>
+              </div>
+            </div>
+            <h4 class="text-3xl font-black tracking-tight mb-2">Ethereal Couture</h4>
+            <p class="font-body italic text-lg text-outline">Nền tảng thương mại điện tử cao cấp cho thời trang bền vững.</p>
+          </div>
+
+          <div class="group cursor-pointer">
+            <div class="aspect-video bg-surface-container-low overflow-hidden rounded-sm mb-8 relative">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwNUB1NO_GtmoovwITrPa6kBGjkLrpwKHM2tRS7GxeZw7B-CIp1cCdPEXig4RQVJjg7VXmiw9X4VdgzWJ6yBUIaI28Cu2f0tZGKup2U8fR2Q9XnNfyiwcb8pL38Nnv-KrKrwDL9ywPAORbeGFRGeHQe4FS8afZaWl4CsSOJOsE4-j_K2dCAwYAJrCm0ctftGxST7wAHNi44uD39RIdjtwzF5SP-ynw4xwNv6Kd0SnfMeDbgFwHpCtIqfU4zVZWT5fr3X7DxXN4Wf4"
+                alt="Nexus Analytics" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"/>
+              <div class="project-overlay">
+                <span class="bg-primary text-on-primary px-8 py-3 rounded-md font-bold tracking-tight">Khám Phá Dự Án</span>
+              </div>
+            </div>
+            <h4 class="text-3xl font-black tracking-tight mb-2">Nexus Analytics</h4>
+            <p class="font-body italic text-lg text-outline">Hệ thống phân tích dữ liệu AI thời gian thực cho doanh nghiệp.</p>
+          </div>
+
+          <div class="group cursor-pointer">
+            <div class="aspect-video bg-surface-container-low overflow-hidden rounded-sm mb-8 relative">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1UkTP703-TkFBgmvRZZvZwMo7rE1u_-pGGN42HzcR0lD0DIwS5EwSbKQNS8Leel6UR1GH79n8SIMSFbPfJlgTlAn0mRZqFqmQclhbuyMkcQcP5bf6UfirCUevFumUAXwzJ_VcSguwnJUwBhDOm9Hf984vTRDznrYgW5W8Gz46MYeZlDwcDuYuHj6b1tzKpZ-u4pl8R0_lHh4a4Zu4PyZ9OazvomRKocymbZ04oY2iC061Mi6YBSkCpCJOImZWHeIaemGxV8SiYwo"
+                alt="Zenith App" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"/>
+              <div class="project-overlay">
+                <span class="bg-primary text-on-primary px-8 py-3 rounded-md font-bold tracking-tight">Khám Phá Dự Án</span>
+              </div>
+            </div>
+            <h4 class="text-3xl font-black tracking-tight mb-2">Zenith App</h4>
+            <p class="font-body italic text-lg text-outline">Ứng dụng theo dõi sức khỏe tinh thần với giao diện tối giản.</p>
+          </div>
+
+          <div class="group cursor-pointer">
+            <div class="aspect-video bg-surface-container-low overflow-hidden rounded-sm mb-8 relative">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN7S5v6tDOcLVICT6j9ff6lKtxT6WD4WdImqKMSreJbpHyxnHvR0P68S1prWadW8qWVP-vVp1dn7jhATssx9Tq_GiVDAw1gecAwCB5KfwbKPwfOMf-xY-027E1VwDj1E9xCGUz5OSzxbi-7fywFyieYNCIQT2FhwU8Y696Uh1OgkrXeVc2bpT0gosAnVFKxQ0ed1TV7VNOEroChfGnVJZduB8mKovyWv9ntY50S368ydQk3IG_HbGgT30v3Xb3h9SNNJ9W87d1rYI"
+                alt="Arcane Collective" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"/>
+              <div class="project-overlay">
+                <span class="bg-primary text-on-primary px-8 py-3 rounded-md font-bold tracking-tight">Khám Phá Dự Án</span>
+              </div>
+            </div>
+            <h4 class="text-3xl font-black tracking-tight mb-2">Arcane Collective</h4>
+            <p class="font-body italic text-lg text-outline">Không gian làm việc chung dành cho các nghệ sĩ kỹ thuật số.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates / Chứng chỉ -->
+    <section id="Chung_chi" class="py-32 px-8 md:px-24 bg-surface-container-low">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="text-center mb-20">
+          <h2 class="font-label uppercase tracking-widest text-outline text-sm mb-4">Chứng Chỉ</h2>
+          <h3 class="text-5xl font-black tracking-tighter">Nền tảng tri thức <br/><span class="font-body italic font-normal text-primary">vững chắc.</span></h3>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="cert-card group">
+            <div class="mb-6 text-primary"><span class="material-symbols-outlined text-4xl">verified_user</span></div>
+            <h4 class="text-xl font-bold mb-2">Google UX Design Professional</h4>
+            <p class="text-outline text-sm font-label uppercase tracking-tighter mb-6">Issued by Google • 2023</p>
+            <button class="w-full py-3 border border-outline-variant/20 group-hover:border-primary/50 transition-all font-bold text-xs uppercase tracking-widest">Xác minh chứng chỉ</button>
+          </div>
+          <div class="cert-card group">
+            <div class="mb-6 text-primary"><span class="material-symbols-outlined text-4xl">code</span></div>
+            <h4 class="text-xl font-bold mb-2">Meta Front-End Developer</h4>
+            <p class="text-outline text-sm font-label uppercase tracking-tighter mb-6">Issued by Meta • 2022</p>
+            <button class="w-full py-3 border border-outline-variant/20 group-hover:border-primary/50 transition-all font-bold text-xs uppercase tracking-widest">Xác minh chứng chỉ</button>
+          </div>
+          <div class="cert-card group">
+            <div class="mb-6 text-primary"><span class="material-symbols-outlined text-4xl">architecture</span></div>
+            <h4 class="text-xl font-bold mb-2">Adobe Certified Expert</h4>
+            <p class="text-outline text-sm font-label uppercase tracking-tighter mb-6">Issued by Adobe • 2022</p>
+            <button class="w-full py-3 border border-outline-variant/20 group-hover:border-primary/50 transition-all font-bold text-xs uppercase tracking-widest">Xác minh chứng chỉ</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Liên hệ -->
+    <section id="Lien_he" class="py-32 px-8 md:px-24">
+      <div class="max-w-[1440px] mx-auto grid md:grid-cols-2 gap-24">
+        <div>
+          <h2 class="font-label uppercase tracking-widest text-outline text-sm mb-4">Liên Hệ</h2>
+          <h3 class="text-6xl font-black tracking-tighter mb-12">Hãy cùng tạo nên <br/><span class="font-body italic font-normal text-primary">điều kỳ diệu.</span></h3>
+          <div class="space-y-12">
+            <div>
+              <p class="font-label uppercase text-[10px] tracking-widest text-outline mb-2">Email</p>
+              <a href="mailto:hello@thecurator.vn" class="text-2xl font-body italic text-on-surface hover:text-primary transition-colors">
+                hello@thecurator.vn
+              </a>
+            </div>
+            <div>
+              <p class="font-label uppercase text-[10px] tracking-widest text-outline mb-2">Văn phòng</p>
+              <p class="text-2xl font-body italic text-on-surface">Quận 1, TP. Hồ Chí Minh, Việt Nam</p>
+            </div>
+            <div class="flex gap-6">
+              <a href="#" class="social-icon"><span class="material-symbols-outlined">public</span></a>
+              <a href="#" class="social-icon"><span class="material-symbols-outlined">share</span></a>
+              <a href="#" class="social-icon"><span class="material-symbols-outlined">link</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="bg-surface-container p-12 rounded-sm border border-outline-variant/10">
+          <form id="contact-form" class="space-y-8">
+            <div>
+              <label class="form-label">Họ và tên</label>
+              <input type="text" class="form-input" placeholder="Nguyễn Văn A"/>
+            </div>
+            <div>
+              <label class="form-label">Email</label>
+              <input type="email" class="form-input" placeholder="email@example.com"/>
+            </div>
+            <div>
+              <label class="form-label">Chủ đề</label>
+              <input type="text" class="form-input" placeholder="Dự án của bạn"/>
+            </div>
+            <div>
+              <label class="form-label">Lời nhắn</label>
+              <textarea rows="4" class="form-input resize-none" placeholder="Mô tả ngắn về yêu cầu..."></textarea>
+            </div>
+            <button type="submit"
+              class="w-full py-5 bg-gradient-to-br from-primary-container to-inverse-primary text-on-primary-container font-black uppercase tracking-widest rounded-md hover:opacity-90 transition-all">
+              Gửi yêu cầu hợp tác
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#1C1B1B] w-full py-20 px-8">
+    <div class="flex flex-col md:flex-row justify-between items-center w-full max-w-[1440px] mx-auto gap-8">
+      <div class="font-bold text-[#E5E2E1] text-2xl tracking-tighter">The Curator</div>
+      <div class="flex gap-12 font-['Newsreader'] italic text-lg text-[#8E90A2]">
+        <a href="#" class="hover:text-[#2E5BFF] transition-colors">LinkedIn</a>
+        <a href="#" class="hover:text-[#2E5BFF] transition-colors">GitHub</a>
+        <a href="#" class="hover:text-[#2E5BFF] transition-colors">Dribbble</a>
+        <a href="#" class="hover:text-[#2E5BFF] transition-colors">Read.cv</a>
+      </div>
+      <p class="font-['Newsreader'] italic text-[#8E90A2] text-sm">© 2024 The Curator. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
